@@ -29,4 +29,4 @@ export interface LawDocument {
   effectiveUntil?: string;
   lastUpdatedAt?: string;
   validAsOf?: string;
-}
+};

@@ -5,10 +5,10 @@ export interface Country {
   nativeName?: string;
   flag?: string;
   officialLanguage: string;
-}
+};
 
 export interface CountryOption {
   value: string;
   label: string;
   code: string;
-}
+};

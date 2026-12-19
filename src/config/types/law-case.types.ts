@@ -20,4 +20,4 @@ export interface LawCase {
 
   createdAt: string;
   lastUpdatedAt?: string;
-}
+};

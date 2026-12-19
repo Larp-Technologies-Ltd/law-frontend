@@ -7,7 +7,7 @@ export type AIMessageStatus = "pending" | "success" | "error";
 export interface AIMessageSource {
   source: LawSource;
   origin: "internal_database" | "web_search";
-}
+};
 
 export interface AIMessage {
   id: string;
@@ -16,7 +16,7 @@ export interface AIMessage {
   status: AIMessageStatus;
   sources?: AIMessageSource[];
   createdAt: string;
-}
+};
 
 export interface AIConversation {
   id: string;
@@ -24,4 +24,4 @@ export interface AIConversation {
   messages: AIMessage[];
   createdAt: string;
   updatedAt: string;
-}
+};

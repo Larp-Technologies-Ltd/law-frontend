@@ -3,4 +3,4 @@ export interface LawCategory {
   name: string;
   description?: string;
   parentId?: string;
-}
+};

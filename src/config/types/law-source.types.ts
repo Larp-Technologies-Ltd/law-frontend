@@ -19,4 +19,4 @@ export interface LawSource {
   publisher?: string;
   publishedAt?: string;
   accessedAt?: string;
-}
+};
