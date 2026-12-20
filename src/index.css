@@ -72,3 +72,146 @@ table {
 #root {
   min-height: 100vh;
 }
+
+.app-layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-header {
+  min-height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 28px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.app-header__title {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.app-header__status {
+  font-size: 13px;
+  color: #64748b;
+}
+
+.app-layout__body {
+  display: flex;
+  flex: 1;
+}
+
+.app-sidebar {
+  width: 240px;
+  flex-shrink: 0;
+  padding: 24px 16px;
+  border-right: 1px solid #e5e7eb;
+}
+
+.app-sidebar__navigation {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.app-sidebar__item {
+  width: 100%;
+  padding: 12px;
+  text-align: left;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+  color: inherit;
+}
+
+.app-sidebar__item:hover {
+  background: #f1f5f9;
+}
+
+.app-sidebar__item--active {
+  background: #e2e8f0;
+  font-weight: 600;
+}
+
+.app-layout__content {
+  flex: 1;
+  min-width: 0;
+  padding: 36px;
+}
+
+.app-layout__content h1 {
+  margin-bottom: 12px;
+  font-size: 28px;
+}
+
+.app-layout__content p {
+  margin-bottom: 10px;
+  color: #64748b;
+}
+
+@media (max-width: 640px) {
+  .app-layout__body {
+    flex-direction: column;
+  }
+
+  .app-sidebar {
+    width: 100%;
+    border-right: none;
+    border-bottom: 1px solid #e5e7eb;
+    padding: 12px;
+  }
+
+  .app-sidebar__navigation {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .app-layout__content {
+    padding: 24px 16px;
+  }
+}
+
+.country-selector {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 180px;
+}
+
+.country-selector label {
+  font-size: 12px;
+  font-weight: 500;
+  color: #64748b;
+}
+
+.country-selector select {
+  width: 100%;
+  padding: 9px 32px 9px 12px;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  background-color: #ffffff;
+  color: #1e293b;
+  font: inherit;
+  font-size: 14px;
+  cursor: pointer;
+  outline: none;
+  transition:
+    border-color 0.15s ease,
+    box-shadow 0.15s ease;
+}
+
+.country-selector select:hover {
+  border-color: #94a3b8;
+}
+
+.country-selector select:focus {
+  border-color: #64748b;
+  box-shadow: 0 0 0 2px rgb(100 116 139 / 12%);
+}
+
+.country-selector select option {
+  background: #ffffff;
+  color: #1e293b;
+}
